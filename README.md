@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard that analyses 1,000 retail transactions to answer core business questions about revenue, customers and product performance.
 
-![Retail Sales Analytics dashboard](images/dashboard.png)
+![Retail Sales Analytics dashboard](retail_sales_dashboard.png)
 
 ## Overview
 
@@ -91,4 +91,3 @@ Microsoft Excel: pivot tables, pivot charts, slicers, timeline, conditional form
 ## Author
 
 **Enrique Arendse**
-[LinkedIn](https://www.linkedin.com/in/enrique-arendse) · [GitHub](https://github.com/enrique-arendse) · enriquearendse031@gmail.com
