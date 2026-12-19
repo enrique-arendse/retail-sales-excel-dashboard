@@ -74,8 +74,7 @@ This is my first end-to-end data analysis project in Excel. Starting from a clea
 retail-sales-excel-dashboard/
 ├── README.md
 ├── Retail_Sales_Dashboard.xlsx
-└── images/
-    └── dashboard.png
+└── retail_sales_dashboard.png
 ```
 
 ## Tools
