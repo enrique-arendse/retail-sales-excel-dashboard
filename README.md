@@ -82,12 +82,6 @@ retail-sales-excel-dashboard/
 
 Microsoft Excel: pivot tables, pivot charts, slicers, timeline, conditional formulas, and custom number formats.
 
-## Next steps
-
-- Repeat the analysis in Power BI and compare the two approaches.
-- Add a day-of-week and price-band analysis.
-- Work with a messy dataset to show data cleaning as well as analysis.
-
 ## Author
 
 **Enrique Arendse**
